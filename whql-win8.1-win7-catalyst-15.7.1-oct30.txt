@@ -1,1 +1,7 @@
 https://www.amd.com/pt/support/downloads/drivers.html/processors/c-series/dual-core-c-50/c-50-with-radeon-hd-6250.html?utm_source=chatgpt.com
+
+1. Descobrir qual é sua placa de vídeo
+No Windows:
+1. Pressione Windows + R.
+2. Digite dxdiag.
+
